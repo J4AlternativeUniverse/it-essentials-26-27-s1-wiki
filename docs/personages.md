@@ -2,10 +2,10 @@
 
 De belangrijkste personages uit dit universum.
 
-Vervang de drie regels met `VUL AAN` door echte personages, en vul de tabel verder aan tot ze er **minstens vijf** bevat.
-
 | Naam | Rol | Eerste verschijning |
 |---|---|---|
-| VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN |
+| Cielo de la Asad | Protagonist | Act 1 |
+| Nick Nebula/Robot KING | Deuteragonist | Act 18 |
+| Ineur | Mentor | Act 46 |
+| Akuma | Antagonist | Act 71 |
+| Shuu Lumina | Sidekick | Act 1 |
